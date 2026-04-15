@@ -1,0 +1,11 @@
+student1={
+    "name":"anisha",
+    "age":20,
+    "reg":192323014
+    }
+student2={
+    "name":"madhu",
+    "age":20,
+    "reg":192323014
+    }
+print("student1|student2")
